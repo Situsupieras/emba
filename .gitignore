@@ -1,2 +1,7 @@
 node_modules
 .expo/
+
+# entorno y secretos
+.env
+.env.local
+.env.*.local
