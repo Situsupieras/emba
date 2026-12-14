@@ -2,7 +2,7 @@
 export const ENV = {
   // Firebase Configuration
   FIREBASE: {
-    API_KEY: process.env.EXPO_PUBLIC_FIREBASE_API_KEY || "AIzaSyCsNRmRkCugFoGP74aWR_086dQ7EN0ChXc",
+    API_KEY: process.env.EXPO_PUBLIC_FIREBASE_API_KEY || "",
     AUTH_DOMAIN: process.env.EXPO_PUBLIC_FIREBASE_AUTH_DOMAIN || "inteligencia-prenatal.firebaseapp.com",
     PROJECT_ID: process.env.EXPO_PUBLIC_FIREBASE_PROJECT_ID || "inteligencia-prenatal",
     STORAGE_BUCKET: process.env.EXPO_PUBLIC_FIREBASE_STORAGE_BUCKET || "inteligencia-prenatal.firebasestorage.app",
